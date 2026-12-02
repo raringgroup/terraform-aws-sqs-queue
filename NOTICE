@@ -1,0 +1,13 @@
+terraform-aws-sqs-queue
+Copyright 2026 Raring Group LLC
+
+This product includes software developed by Raring Group LLC (https://github.com/raringgroup).
+
+Portions of this software are derived from sqs-queue component of terraform-aws-components (https://github.com/cloudposse/terraform-aws-components/tree/main/modules/sqs-queue),
+Copyright 2024 Cloud Posse, LLC, licensed under the Apache License, Version 2.0.
+The file _context.tf (and examples/*/_context.tf) is derived from terraform-null-label (https://github.com/cloudposse/terraform-null-label), Copyright 2017-2020 Cloud Posse, LLC.
+Modifications by Raring Group LLC:
+- Converted the component into a standalone module: removed the account-map iam-roles provider wiring, the component README and its changelog.
+- Replaced the Cloud Posse null-label context with the Raring Group context module (terraform-null-context); removed the region variable (provided by the context).
+- Replaced the cloudposse/iam-policy/aws module with a native aws_iam_policy_document.
+- Terraform requirement raised to >= 1.3.0.
